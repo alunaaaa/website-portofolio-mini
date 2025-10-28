@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kontak Narendra</title>
+<style>
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background-color: #fff;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Container utama */
+.contact-section {
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 50px 30px;
+    background-color: #f0f4ff; /* Card biru lembut */
+    border-radius: 15px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+/* Header */
+.contact-section h2 {
+    font-size: 2em;
+    color: #1a3f6c;
+    margin-bottom: 25px;
+    border-bottom: 3px solid #1a3f6c;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+/* Paragraph */
+.contact-section p {
+    font-size: 1.1em;
+    margin-bottom: 15px;
+}
+
+/* Media Sosial */
+.social-contact {
+    margin: 20px 0;
+    font-size: 1.1em;
+}
+.social-contact p {
+    margin: 5px 0;
+}
+
+/* Formulir */
+.contact-form {
+    margin-top: 30px;
+    text-align: left;
+}
+.contact-form label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+.contact-form input, 
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 1em;
+    box-sizing: border-box;
+}
+.contact-form button {
+    background: #1a3f6c;
+    color: #fff;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 8px;
+    font-size: 1em;
+    cursor: pointer;
+    margin-right: 15px;
+    transition: 0.3s;
+}
+.contact-form button:hover {
+    background: #38598b;
+    box-shadow: 0 0 15px rgba(56,89,139,0.5);
+}
+
+/* Catatan */
+.contact-section .note {
+    margin-top: 30px;
+    font-style: italic;
+    font-weight: bold;
+    background-color: #cce0ff;
+    color: #1a3f6c;
+    padding: 15px 20px;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 1.1em;
+}
+
+/* Button tambahan untuk kembali ke beranda */
+.back-btn {
+    display: inline-block;
+    margin-top: 20px;
+    background: #4b5d67;
+    color: #fff;
+    padding: 12px 30px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.back-btn:hover {
+    background: #667d8c;
+    box-shadow: 0 0 15px rgba(102,125,140,0.5);
+}
+
+/* Responsive */
+@media screen and (max-width: 600px) {
+    .contact-section {
+        padding: 30px 15px;
+    }
+    .contact-section h2 {
+        font-size: 1.8em;
+    }
+    .contact-section p, .social-contact p {
+        font-size: 1em;
+    }
+    .contact-form input, .contact-form textarea {
+        font-size: 0.95em;
+    }
+}
+</style>
+</head>
+<body>
+
+<section class="contact-section">
+    <h2>📬 Kontak Narendra</h2>
+    <p>Ingin berkolaborasi, mengajukan pertanyaan, atau sekadar menyapa? Kamu bisa menghubungi Narendra melalui beberapa cara berikut:</p>
+    
+    <p><strong>Email:</strong> ✉️ narendra.penulis@email.com</p>
+
+    <div class="social-contact">
+        <p><strong>Instagram:</strong> @narendra_official</p>
+        <p><strong>Facebook:</strong> Narendra Penulis</p>
+        <p><strong>TikTok:</strong> @narendra_story</p>
+        <p><strong>Telepon / WhatsApp:</strong> 📞 +62 838 2482 268</p>
+    </div>
+
+    <h3>Formulir Kontak</h3>
+    <form class="contact-form">
+        <label for="name">Nama:</label>
+        <input type="text" id="name" name="name" placeholder="Nama kamu">
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" placeholder="Email kamu">
+
+        <label for="message">Pesan:</label>
+        <textarea id="message" name="message" rows="5" placeholder="Tulis pesanmu"></textarea>
+
+        <button type="submit">Kirim Pesan</button>
+        <a href="index.html" class="back-btn">← Kembali ke Beranda</a>
+    </form>
+
+    <p class="note">Narendra selalu terbuka untuk diskusi kreatif, kolaborasi, dan undangan acara literasi. Jangan ragu untuk menghubungi!</p>
+</section>
+
+</body>
+</html>

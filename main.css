@@ -1,0 +1,415 @@
+body {
+  font-family: 'Roboto', sans-serif;
+  background: #f0f2f5;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+.container {
+  width: 90%;
+  margin: 0 auto;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
+}
+header nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+header nav a:hover {
+  color: #1f1f6a;
+  border-bottom: 2px solid #1f1f6a;
+}
+
+.hero {
+  position: relative;
+  padding: 80px 20px;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.hero-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, #1f1f6a, #4b5d67);
+  clip-path: polygon(0 0, 100% 0, 100% 70%, 0 100%);
+  z-index: -2;
+  opacity: 0.85;
+}
+
+.hero::before, .hero::after {
+  content: '';
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.1);
+  z-index: -1;
+}
+.hero::before {
+  width: 200px;
+  height: 200px;
+  top: 50px;
+  left: -50px;
+}
+.hero::after {
+  width: 300px;
+  height: 300px;
+  bottom: -100px;
+  right: -100px;
+}
+
+/* Hero content flex */
+.hero-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  flex-wrap: wrap; /* supaya responsive */
+}
+
+/* Intro text */
+.hero .intro {
+  color: #fff;
+  max-width: 550px;
+  text-align: left;
+}
+.hero .intro p {
+  font-size: 1.1em;
+  margin-bottom: 8px;
+}
+.hero .intro h1 {
+  font-size: 2.8em;
+  margin-bottom: 15px;
+}
+.hero .intro button {
+  background: #fff;
+  color: #1f1f6a;
+  padding: 12px 25px;
+  border-radius: 8px;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-top: 10px;
+}
+.hero .intro button:hover {
+  background: #4b5d67;
+  color: #fff;
+}
+
+/* Hero image */
+.hero-img {
+  max-width: 400px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+  transition: transform 0.3s;
+}
+.hero-img:hover {
+  transform: scale(1.05);
+}
+
+/* Responsive untuk layar kecil */
+@media screen and (max-width: 900px) {
+  .hero-content {
+    flex-direction: column;
+    text-align: center;
+  }
+  .hero .intro {
+    text-align: center;
+    margin-bottom: 30px;
+  }
+  .hero-img {
+    max-width: 300px;
+  }
+}
+
+/* Brand */
+.brand {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background: #fff;
+  padding: 20px;
+  margin: 50px 0;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  flex-wrap: wrap;
+}
+
+/* Specializing */
+.specializing {
+    position: relative;
+    background: linear-gradient(135deg, #eef2f7 0%, #dfe7f2 100%);
+    padding: 60px 20px;
+    text-align: center;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+/* Decorative circles */
+.specializing::before,
+.specializing::after {
+    content: '';
+    position: absolute;
+    border-radius: 50%;
+    background: rgba(31,31,106,0.1); /* warna ungu transparan */
+    z-index: 0;
+}
+.specializing::before {
+    width: 200px;
+    height: 200px;
+    top: -50px;
+    left: -50px;
+}
+.specializing::after {
+    width: 300px;
+    height: 300px;
+    bottom: -100px;
+    right: -100px;
+}
+
+/* Cards tetap di atas hiasan */
+.special-cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    position: relative; /* supaya card di atas decorative shapes */
+    z-index: 1;
+}
+
+.special-card {
+    background: #fff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    width: 220px;
+    text-align: center;
+    transition: 0.3s;
+}
+.special-card i {
+    font-size: 2.5em;
+    color: #1f1f6a;
+    margin-bottom: 12px;
+}
+.special-card:hover {
+    transform: translateY(-8px);
+}
+
+/* Why Me */
+.why-me {
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 80px 0;
+    gap: 40px;
+    padding: 60px 20px;
+    background: linear-gradient(135deg, #f5f5f5 0%, #e0e0e0 100%);
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+/* Decorative shapes */
+.why-me::before,
+.why-me::after {
+    content: '';
+    position: absolute;
+    border-radius: 50%;
+    background: rgba(31,31,106,0.1); /* ungu transparan */
+    z-index: 0;
+}
+.why-me::before {
+    width: 200px;
+    height: 200px;
+    top: -50px;
+    left: -50px;
+}
+.why-me::after {
+    width: 300px;
+    height: 300px;
+    bottom: -80px;
+    right: -80px;
+}
+
+/* Konten tetap di atas hiasan */
+.why-me .content {
+    max-width: 50%;
+    position: relative;
+    z-index: 1;
+}
+
+.why-me .content h2 {
+    font-size: 2em;
+    margin-bottom: 20px;
+}
+.why-me .content p {
+    font-size: 1em;
+    color: #333;
+    line-height: 1.6;
+}
+.why-me .content button {
+    margin-top: 20px;
+    background-color: #4b5d67;
+    color: #fff;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.why-me .content button:hover {
+    background-color: #1f1f6a;
+}
+
+/* Gambar Why Me */
+.why-img {
+    max-width: 45%;
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    position: relative;
+    z-index: 1;
+}
+
+/* Responsive untuk layar kecil */
+@media screen and (max-width: 900px) {
+    .why-me {
+        flex-direction: column;
+        text-align: center;
+    }
+    .why-me .content {
+        max-width: 100%;
+        margin-bottom: 30px;
+    }
+    .why-img {
+        max-width: 80%;
+    }
+}
+
+/* Testimoni */
+.testimoni {
+  text-align: center;
+  margin: 60px 0;
+}
+.testimoni h2 {
+  margin-bottom: 30px;
+}
+.testimoni .cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+.testimoni .card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  width: 250px;
+  text-align: center;
+  font-size: 0.9em;
+}
+.testimoni .card img {
+  border-radius: 50%;
+  margin-bottom: 15px;
+}
+
+/* Contact */
+.contact {
+    position: relative;
+    text-align: center;
+    padding: 80px 20px;
+    background: linear-gradient(135deg, #f8f9fa, #e0e7f1);
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+/* Decorative circles */
+.contact::before,
+.contact::after {
+    content: '';
+    position: absolute;
+    border-radius: 50%;
+    background: rgba(31,31,106,0.1);
+    z-index: 0;
+}
+.contact::before {
+    width: 150px;
+    height: 150px;
+    top: -30px;
+    left: -30px;
+}
+.contact::after {
+    width: 250px;
+    height: 250px;
+    bottom: -50px;
+    right: -50px;
+}
+
+/* Konten di atas hiasan */
+.contact h2, 
+.contact p, 
+.contact button, 
+.contact .social-icons, 
+.contact .terserah {
+    position: relative;
+    z-index: 1;
+}
+
+.contact h2 {
+    font-size: 2em;
+    margin-bottom: 20px;
+}
+.contact p {
+    font-size: 1.1em;
+    color: #333;
+    margin: 5px 0;
+}
+.contact button {
+    background-color: #4b5d67;
+    color: #fff;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin: 15px 0;
+    transition: 0.3s;
+}
+.contact button:hover {
+    background-color: #1f1f6a;
+}
+
+/* Social icons */
+.social-icons a {
+    font-size: 1.5em;
+    margin: 0 10px;
+    color: #1f1f6a;
+    transition: 0.3s;
+}
+.social-icons a:hover {
+    color: #333;
+}
+
+
+
+/* Responsive */
+@media screen and (max-width: 900px) {
+    .contact button {
+        width: 80%;
+    }
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px 0;
+  background: #f0f2f5;
+}
